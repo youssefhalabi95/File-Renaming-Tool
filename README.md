@@ -1,5 +1,5 @@
 # File-Renaming-Tool
-How to use:
+How to use .exe file:
 
 1- Open tool
 
