@@ -1,2 +1,12 @@
 # File-Renaming-Tool
-The tool allows user to select a folder and rename files inside it sequentially. The tool only works on files inside the folder and includes error handling.
+How to use:
+
+1- Open tool
+
+2- click "Select Folder and Rename Files"
+
+3- Select folder
+
+4- Go back and check folder after you see the message "Files Renamed Successfully"
+
+
